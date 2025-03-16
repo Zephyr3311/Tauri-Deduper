@@ -36,13 +36,13 @@ const columns = createColumns<FileEntry>([
 ]);
 
 export function BigFiles() {
+  const data = useAtomValue(bigFilesAtom);
   const [rowSelection, setRowSelection] = useAtom(bigFilesRowSelectionAtom);
-  const bigFiles = useAtomValue(bigFilesAtom);
 
   return (
     <DataTable
       className="flex-1 rounded-none border-none grow"
-      data={bigFiles}
+      data={data}
       columns={columns}
       rowIdField="path"
       rowSelection={rowSelection}
