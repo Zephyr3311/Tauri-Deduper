@@ -12,7 +12,6 @@ import {
   TableRowSelectionHeader,
 } from '~/components/data-table';
 import type { DuplicateEntry } from '~/types';
-import { isImage } from '~/utils/common';
 import { ImagePreview } from './image-preview';
 
 const columns: ColumnDef<DuplicateEntry>[] = [
@@ -99,7 +98,7 @@ export function DuplicateFiles() {
 
 function FileName(props: { row: Row<DuplicateEntry> }) {
   const { row } = props;
-  const { hidden, path, fileName } = row.original;
+  const { hidden, path, fileName, isImage } = row.original;
 
   const settings = useAtomValue(settingsAtom);
 
@@ -107,7 +106,7 @@ function FileName(props: { row: Row<DuplicateEntry> }) {
     return null;
   }
 
-  if (settings.duplicateImagePreview && isImage(fileName)) {
+  if (settings.duplicateImagePreview && isImage) {
     return (
       <ImagePreview path={path}>
         <div className="truncate">{fileName}</div>
