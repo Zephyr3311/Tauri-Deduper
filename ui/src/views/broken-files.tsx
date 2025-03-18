@@ -24,7 +24,7 @@ const columns = createColumns<BrokenEntry>([
     accessorKey: 'errorString',
     header: 'Type of error',
     size: 160,
-    minSize: 100,
+    minSize: 110,
   },
   {
     accessorKey: 'size',
