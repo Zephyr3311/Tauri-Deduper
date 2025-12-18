@@ -1,4 +1,6 @@
-## CzkawkaTauri
+## Tauri-Deduper
+
+
 
 A Tauri-based frontend for [Czkawka](https://github.com/qarmin/czkawka) on macOS and Windows.
 
@@ -8,13 +10,13 @@ A Tauri-based frontend for [Czkawka](https://github.com/qarmin/czkawka) on macOS
 
 ### Installation
 
-- [Download the latest release](https://github.com/shixinhuang99/czkawka-tauri/releases)
+- [Download the latest release](https://github.com/Zephyr3311/czkawka-tauri/releases)
 
 - **Homebrew**:
 
 ```sh
 # Install
-brew tap shixinhuang99/brew
+brew tap Zephyr3311/brew
 brew install --cask czkawka-tauri
 # or
 brew install --cask czkawka-tauri-ffmpeg

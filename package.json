@@ -2,13 +2,13 @@
   "name": "czkawka-tauri-root",
   "private": true,
   "version": "0.1.0",
-  "author": "shixinhuang99 <shixinhuang99@gmail.com>",
+  "author": "Zephyr3311 <Zephyr3311@gmail.com>",
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shixinhuang99/czkawka-tauri.git"
+    "url": "git+https://github.com/Zephyr3311/czkawka-tauri.git"
   },
-  "homepage": "https://github.com/shixinhuang99/czkawka-tauri",
+  "homepage": "https://github.com/Zephyr3311/czkawka-tauri",
   "description": "A Tauri-based frontend for Czkawka on macOS and Windows",
   "scripts": {
     "build:ui": "pnpm run --filter ./ui build",

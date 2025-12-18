@@ -2,9 +2,9 @@
 name = "czkawka-tauri"
 version = "1.0.5"
 edition = "2024"
-authors = ["shixinhuang99 <shixinhuang99@gmail.com>"]
+authors = ["Zephyr3311 <Zephyr3311@gmail.com>"]
 description = "A Tauri-based frontend for Czkawka on macOS and Windows"
-repository = "https://github.com/shixinhuang99/czkawka-tauri"
+repository = "https://github.com/Zephyr3311/czkawka-tauri"
 license = "MIT"
 publish = false
 

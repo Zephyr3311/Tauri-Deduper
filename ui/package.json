@@ -5,7 +5,7 @@
   "type": "module",
   "productName": "CzkawkaTauri",
   "repository": {
-    "url": "https://github.com/shixinhuang99/czkawka-tauri"
+    "url": "https://github.com/Zephyr3311/czkawka-tauri"
   },
   "scripts": {
     "dev": "vite",
