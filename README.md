@@ -1,6 +1,6 @@
 ## Tauri-Deduper
 
-
+Cross-platform deduplication app that simplifies removing redundant files, offering better defaults and integration than traditional GUIs.
 
 A Tauri-based frontend for [Czkawka](https://github.com/qarmin/czkawka) on macOS and Windows.
 
